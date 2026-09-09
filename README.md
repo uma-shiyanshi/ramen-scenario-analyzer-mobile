@@ -1,3 +1,58 @@
+<div align="center">
+
+# 🛠️ ramen-scenario-analyzer-mobile
+
+**拉面杯状态分析浮窗（纯展示）**
+
+![仓库](https://img.shields.io/badge/仓库-xf8410-8B5CF6?style=flat-square) ![分支](https://img.shields.io/badge/分支-1-10B981?style=flat-square) ![版本](https://img.shields.io/badge/版本-0-F59E0B?style=flat-square) ![CI](https://img.shields.io/badge/CI-2-3B82F6?style=flat-square)
+
+</div>
+
+---
+> 📌 **一句话定位**：拉面杯状态分析浮窗（纯展示）
+
+## 🧭 项目定位
+
+拉面杯的<b>纯状态分析器</b>：只读展示素材、盛況度、支援卡等实时状态，不做决策（决策交给决策浮窗与 NN）。与决策浮窗共用 hlpatch 数据源。
+
+## ✨ 核心功能
+- 素材/盛況度实时显示- 支援卡信息展示- 纯只读，零决策逻辑
+
+## 🌿 分支导览（共 1 个分支全览）
+
+<details open>
+<summary><b>点击收起/展开全部分支用途说明</b></summary>
+
+| 分支 | 用途说明 |
+|---|---|
+| `main` | 主干 |
+| `workbench/audit-fix` | 审计修复线 |
+
+</details>
+
+## 🏷️ 版本历史
+
+无 release，产物走 CI artifact。
+
+完整版本列表 ➡️ [Releases 页](../../releases)
+
+## ⚙️ CI 流水线（共 2 条）
+
+| 流水线 | 用途说明 |
+|---|---|
+| Android CI | 编译 + 单测 + APK |
+| Ramen Analyzer Compat | 兼容性校验 |
+
+
+---
+
+## 📜 历史介绍存档
+
+> 以下为仓库原有介绍，**内容未删改**，仅移入存档区（新版介绍以本页上方为准）。
+
+<details>
+<summary><b>点击展开原 README</b></summary>
+
 # ramen-scenario-analyzer-mobile
 
 赛马娘拉面杯（scenario 14）剧本分析器 — Android 手机版。
@@ -61,3 +116,6 @@ http://127.0.0.1:18765/summary
 ## 许可证
 
 GPL-3.0，与上游 URA-Plugins 项目一致。
+
+
+</details>
