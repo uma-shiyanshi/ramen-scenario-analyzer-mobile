@@ -305,7 +305,7 @@ class DataCollector(
      * 采集 sniff 缓冲区中的拉面杯相关协议数据
      *
      * /api/sniff/metadata 返回最近拦截到的请求/响应
-     * 从中筛选拉面杯相关路径（single_mode_ramen/*）
+     * 从中筛选拉面杯相关路径（single_mode_ramen/...）
      *
      * 不额外触发 IL2CPP 调用，不会导致闪退
      */
